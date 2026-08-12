@@ -1,0 +1,181 @@
+# Dataset Mapping
+
+This file maps the dataset URLs from `main.txt` to the learning modules listed in `goals.txt`.
+
+## Module 1: Introduction to Machine Learning
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/AB_NYC_2019.csv
+  - Use for basic EDA, feature exploration, and simple model demonstrations.
+- https://raw.githubusercontent.com/alexeygrigorev/mlbookcamp-code/master/chapter-02-car-price/data.csv
+  - Use for introductory regression examples and pipeline building.
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/laptops.csv
+  - Use for data understanding, cleaning, and initial analysis.
+
+## Module 2: Machine Learning for Regression
+- https://raw.githubusercontent.com/alexeygrigorev/mlbookcamp-code/master/chapter-02-car-price/data.csv
+  - Classic regression dataset for target price prediction.
+- https://www.kaggle.com/datasets/camnugent/california-housing-prices
+  - Regression dataset for housing price prediction.
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/housing.csv
+  - Regression dataset for house price prediction and feature engineering.
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/car_fuel_efficiency.csv
+  - Regression dataset for predicting fuel efficiency.
+
+## Module 3: Machine Learning for Classification
+- https://raw.githubusercontent.com/alexeygrigorev/mlbookcamp-code/master/chapter-06-trees/CreditScoring.csv
+  - Credit scoring classification dataset.
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/AER_credit_card_data.csv
+  - Credit card classification dataset.
+- https://www.kaggle.com/datasets/kapturovalexander/bank-credit-scoring/data
+  - Bank credit scoring classification dataset.
+- https://archive.ics.uci.edu/static/public/222/bank+marketing.zip
+  - Bank marketing classification dataset.
+- https://www.kaggle.com/datasets/idowuadamo/students-performance-in-2024-jamb
+  - Student performance classification dataset.
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/course_lead_scoring.csv
+  - Lead scoring classification dataset.
+- https://raw.githubusercontent.com/alexeygrigorev/datasets/master/AB_NYC_2019.csv
+  - Airbnb classification example (e.g. room type or neighbourhood classification).
+
+## Module 4: Evaluation Metrics for Classification
+Use the same classification datasets from Module 3 to compute and compare metrics such as accuracy, precision, recall, F1-score, and ROC AUC.
+- CreditScoring.csv
+- AER_credit_card_data.csv
+- bank-credit-scoring
+- bank+marketing.zip
+- students-performance-in-2024-jamb
+- course_lead_scoring.csv
+- AB_NYC_2019.csv
+
+## Module 6: Decision Trees & Ensemble Learning
+Use classification datasets for tree-based models and ensemble learning.
+- CreditScoring.csv
+- AER_credit_card_data.csv
+- bank-credit-scoring
+- bank+marketing.zip
+- students-performance-in-2024-jamb
+- course_lead_scoring.csv
+- AB_NYC_2019.csv
+
+## Module 8: Neural Networks & Deep Learning
+Use image datasets for neural network and deep learning practice.
+- https://github.com/alexeygrigorev/large-datasets/releases/download/dogs-cats/train.zip
+- https://github.com/alexeygrigorev/dino-or-dragon/releases/download/data/dino-dragon.zip
+- https://github.com/SVizor42/ML_Zoomcamp/releases/download/bee-wasp-data/data.zip
+- https://github.com/SVizor42/ML_Zoomcamp/releases/download/straight-curly-data/data.zip
+
+## Expanded Coverage
+
+The modules below fill data and validation patterns that are weak or absent in the original mapping. The task for each dataset follows its official source; do not invent a different target or business problem.
+
+## Module 9: Multiclass Tabular Learning at Scale
+- https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_covtype.html
+  - Forest Covertypes: predict dominant cover type.
+  - 581,012 samples, 54 features, 7 classes.
+  - Use stratified splits and macro/per-class metrics.
+
+## Module 10: Sparse Text Classification
+- https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_20newsgroups.html
+  - 20 Newsgroups: classify 18,846 posts into 20 topics.
+  - Learn TF-IDF, Naive Bayes, logistic regression, and linear SVM.
+  - Use the official division and remove headers/footers/quotes to reduce metadata shortcuts.
+- https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+  - SMS Spam Collection: classify 5,574 messages as ham or spam.
+  - Learn TF-IDF, Naive Bayes, logistic regression, and linear SVM.
+  - Evaluate PR-AUC and false positives; messages are not chronologically sorted.
+
+## Module 11: Multilabel Learning
+- https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_rcv1.html
+  - RCV1-v2: 804,414 samples, 47,236 sparse features, 103 possible topic labels.
+  - Preserve multilabel targets and use the documented nearly chronological split.
+  - Evaluate micro/macro/samples-F1 and precision/recall@k.
+
+## Module 12: Time-Aware Validation & Forecasting
+- https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
+  - Bike Sharing: regress hourly/daily rental counts.
+  - Use chronological rolling/expanding-window evaluation and past-only lag features.
+  - Learn seasonal baselines, linear/boosting models, ETS, and ARIMA-family models.
+
+## Module 13: Unsupervised Clustering
+- https://archive.ics.uci.edu/dataset/352/online+retail
+  - Online Retail: 541,909 sequential transactions; official source includes clustering.
+  - Follow source-referenced RFM/customer segmentation.
+  - Evaluate stability and profiles; do not treat cluster IDs as labels.
+
+## Module 14: Anomaly Detection
+- https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_kddcup99.html
+  - KDDCup99 network records; use `SA` or `SF` subsets for outlier exercises.
+  - Learn Isolation Forest, LOF, and One-Class SVM.
+  - Evaluate precision-recall and false-positive budget; avoid the unrealistic full anomaly ratio.
+
+## Module 15: Ranking & Recommendation
+- https://files.grouplens.org/datasets/movielens/ml-100k.zip
+  - MovieLens 100K stable benchmark: 100,000 ratings, 1,000 users, 1,700 movies.
+  - Learn popularity, neighborhood collaborative filtering, matrix factorization, and ranking.
+  - Use timestamp-aware per-user holdout and ranking@K metrics; read GroupLens terms.
+
+## Module 16: Grouped / Subject-Based Generalization
+- https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
+  - UCI HAR: classify six activities; 10,299 windows, 561 features, 30 subjects.
+  - Keep subjects disjoint with the official partition or GroupKFold.
+  - Never randomly mix overlapping windows from subjects across splits.
+
+## Module 17: Production Drift & Online Evaluation
+- https://moa.cms.waikato.ac.nz/datasets/
+  - Electricity/ELEC2: classify price movement from 45,312 ordered instances.
+  - Preserve stream order; use prequential predict-then-update evaluation.
+  - Compare static/incremental/adaptive models and track alarms, recovery, and false alarms.
+
+## Module 18: Learning to Rank
+- https://www.microsoft.com/en-us/research/project/mslr/
+  - MSLR-WEB10K: rank query-URL pairs with relevance labels 0 to 4 and 136 features.
+  - Use the official query-disjoint folds; never randomly split rows within query IDs.
+  - Learn pointwise, pairwise, and LambdaMART-style ranking; evaluate NDCG/MAP/Precision@K.
+  - Accept and follow the Microsoft dataset agreement.
+
+## Module 19: Multiclass Vision & Semantic Segmentation
+- https://docs.pytorch.org/vision/stable/generated/torchvision.datasets.OxfordIIITPet.html
+  - Oxford-IIIT Pet provides 37 category labels and segmentation trimaps.
+  - Learn transfer-learning classification and U-Net-style segmentation.
+  - Use trainval/test; apply matching geometry to image and mask; evaluate macro-F1 and IoU/Dice.
+
+## Module 20: Object Detection & Instance Segmentation
+- https://cocodataset.org/
+  - COCO provides object detection and segmentation tasks with 80 object categories.
+  - Learn transfer learning for Faster R-CNN/RetinaNet/YOLO and Mask R-CNN-style models.
+  - Use official splits, annotations, evaluator, and COCO AP; start with a documented subset.
+
+## Module 21: Information Retrieval & RAG Evaluation
+- https://github.com/beir-cellar/beir
+  - Begin with BEIR SciFact and keep corpus, queries, and qrels roles intact.
+  - Learn BM25, dense retrieval, ANN indexing, and cross-encoder reranking.
+  - Evaluate Recall/NDCG/MAP, latency, and index size; verify underlying dataset licenses.
+
+## Module 22: Audio Classification
+- https://www.tensorflow.org/datasets/catalog/speech_commands
+  - Speech Commands: limited-vocabulary keyword spotting with 12 documented labels.
+  - Learn spectrogram + CNN and transfer learning; evaluate unknown/noise false accepts.
+  - Use official train/validation/test splits and preserve speaker separation when possible.
+
+## Module 23: Graph Machine Learning
+- https://ogb.stanford.edu/docs/nodeprop/
+  - OGBN-Arxiv: predict paper subject area on a directed citation graph.
+  - Learn feature-only baseline, label propagation, GCN/GraphSAGE/GAT, and sampling.
+  - Preserve graph structure and use the official temporal split/evaluator.
+
+## Coverage Matrix
+- Multiclass tabular at scale -> Forest Covertypes -> stratified macro/per-class evaluation.
+- Sparse text -> 20 Newsgroups -> official time-based split and leakage-safe vectorization.
+- Multilabel -> RCV1 -> nearly chronological multilabel evaluation.
+- Time-aware validation and forecasting -> Bike Sharing -> rolling/expanding backtests.
+- Clustering without target -> Online Retail -> stable source-grounded customer profiles.
+- Anomaly detection -> KDDCup99 SA/SF -> precision-recall and alert budget.
+- Ranking/recommendation -> MovieLens 100K -> timestamp-aware per-user ranking evaluation.
+- Grouped/subject split -> UCI HAR -> subject-disjoint validation.
+- Production drift -> Electricity/ELEC2 -> ordered prequential evaluation.
+- Binary short text -> SMS Spam -> PR-AUC and false-positive analysis.
+- Learning to rank -> MSLR-WEB10K -> query-disjoint NDCG/MAP evaluation.
+- Multiclass vision and semantic segmentation -> Oxford-IIIT Pet -> macro-F1 and IoU/Dice.
+- Object detection and instance segmentation -> COCO -> official COCO AP evaluation.
+- Retrieval/RAG -> BEIR SciFact -> qrels-based Recall/NDCG/MAP evaluation.
+- Audio classification -> Speech Commands -> official split and unknown/noise evaluation.
+- Graph ML -> OGBN-Arxiv -> official temporal split/evaluator.

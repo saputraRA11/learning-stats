@@ -1,0 +1,21 @@
+Module 1: Introduction to Machine Learning
+Module 2: Machine Learning for Regression
+Module 3: Machine Learning for Classification
+Module 4: Evaluation Metrics for Classification
+Module 6: Decision Trees & Ensemble Learning
+Module 8: Neural Networks & Deep Learning
+Module 9: Multiclass Tabular Learning at Scale
+Module 10: Sparse Text Classification
+Module 11: Multilabel Learning
+Module 12: Time-Aware Validation & Forecasting
+Module 13: Unsupervised Clustering
+Module 14: Anomaly Detection
+Module 15: Ranking & Recommendation
+Module 16: Grouped / Subject-Based Generalization
+Module 17: Production Drift & Online Evaluation
+Module 18: Learning to Rank
+Module 19: Multiclass Vision & Semantic Segmentation
+Module 20: Object Detection & Instance Segmentation
+Module 21: Information Retrieval & RAG Evaluation
+Module 22: Audio Classification
+Module 23: Graph Machine Learning
